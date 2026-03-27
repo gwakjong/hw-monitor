@@ -1,0 +1,25 @@
+server:
+  port: 18080
+
+springdoc:
+  swagger-ui:
+    path: /swagger-ui.html
+
+spring:
+  datasource:
+    url: jdbc:h2:mem:turbotest;MODE=MYSQL;DB_CLOSE_DELAY=-1;DB_CLOSE_ON_EXIT=FALSE
+    driver-class-name: org.h2.Driver
+    username: sa
+    password:
+  h2:
+    console:
+      enabled: true
+      path: /h2-console
+
+app:
+  usertest:
+    base-url: http://localhost:18080
+    page-path: /usertest
+    target-path: /api/usertest/mixed
+    jmeter-home: C:/work/bin/JMeter/apache-jmeter-5.6.3
+    output-dir: build/usertest-jmeter
